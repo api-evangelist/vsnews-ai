@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VsNews is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.vsnews.ai/
+VsNews provides AI‑driven technology and finance news flashes in Chinese, delivering real‑time market updates via JSON, RSS feeds, and an MCP interface. The service offers a skill definition, an llms.txt index, and an open‑source GitHub repository (https://github.com/VSNEWS/VSNEWS). It aims to keep users informed about AI developments, tech trends, and financial market movements.
+
+**Areas:** Company · AI · News · Finance · Chinese
+
+## VsNews on APIs.io
+
+Everything profiled for VsNews is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vsnews-ai/](https://apis.io/providers/vsnews-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [VsNews News API](https://apis.io/apis/vsnews-ai/vsnews-ai-news-api/) — The News API from VsNews, for news.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VsNews Agentic Access](https://apis.io/agentic-access/vsnews-ai/vsnews-ai-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [LatestNewsResponse](https://apis.io/schemas/vsnews-ai/vsnews-ai-latest-news-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vsnews Ai Context](https://apis.io/jsonld/vsnews-ai/vsnews-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VsNews API Rules](https://apis.io/rules/vsnews-ai/vsnews-ai-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VsNews Domain Security](https://apis.io/security/vsnews-ai/vsnews-ai-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.vsnews.ai/)
+- [Documentation](https://www.vsnews.ai/openapi/news-latest.yaml)
+- [Terms of service](https://www.vsnews.ai/legal/terms)
+- [Privacy policy](https://www.vsnews.ai/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 35.3** — thin · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 53.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 22.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 13.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vsnews-ai/](https://apis.io/providers/vsnews-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VsNews: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vsnews-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
