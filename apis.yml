@@ -1,0 +1,29 @@
+aid: vsnews-ai
+name: VsNews
+description: 'VsNews is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/vsnews-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.vsnews.ai/
+- type: Documentation
+  url: https://www.vsnews.ai/openapi/news-latest.yaml
+x-submission-notes: OWNER SUBMISSION. AI, tech and finance news flashes (Chinese-language site). JSON,
+  RSS, MCP https://www.vsnews.ai/mcp (docs /mcp.html), /skill.md, llms.txt, https://github.com/VSNEWS/VSNEWS.
+  No key. Content copyright stays with the original publishers.
+x-submission-probe: 'probed 2026-12-30: OpenAPI 3.0.3 (yaml) 200; MCP initialize 200'
